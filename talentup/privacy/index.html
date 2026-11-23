@@ -63,7 +63,7 @@
         <h1>Privacy Policy for TalentUp Applications</h1>
         <div class="meta">
           <span>Effective date: 1 October 2026</span>
-          <span>Last updated: 16 November 2026</span>
+          <span>Last updated: 22 November 2026</span>
           <span>Data Fiduciary: Satsun, Chennai, India</span>
         </div>
       </div>
@@ -130,10 +130,11 @@
 <section id="sign-in-and-account" class="level3">
 <h3>3.1 Sign-in and account</h3>
 <ul>
-<li>We use <strong>Firebase Authentication</strong> for sign-in with <strong>Google</strong>, with <strong>Apple</strong> (on iPhone) or with a <strong>mobile number and one-time password (OTP)</strong>.</li>
-<li>We receive a unique user ID. With Google sign-in we also receive the account’s email address and name. With Sign in with Apple we receive the email address you choose to share, which may be a private relay address from Apple’s Hide My Email, and your name if you choose to share it. With OTP sign-in we receive the mobile number used.</li>
+<li>We use <strong>Firebase Authentication</strong> for sign-in with <strong>Google</strong>, with <strong>Apple</strong> (on iPhone), with an <strong>email address and password</strong>, or with a <strong>mobile number and one-time password (OTP)</strong>.</li>
+<li>We receive a unique user ID. With Google sign-in we also receive the account’s email address and name. With Sign in with Apple we receive the email address you choose to share, which may be a private relay address from Apple’s Hide My Email, and your name if you choose to share it. With email and password sign-in we receive the email address you sign up with. With OTP sign-in we receive the mobile number used.</li>
 <li>We also create a randomly generated <strong>device-session identifier</strong> with timestamps. We use it to show a notice when the account is signed in on another device.</li>
 <li><strong>Using the app without signing in:</strong> you can choose “Skip for now”. We then create an anonymous Firebase account with a unique user ID, so progress is saved on that phone. If you sign in later, the progress moves to the signed-in account. A guest must sign in before buying Premium.</li>
+<li><strong>Welcome email record:</strong> if we send you a welcome email (section 4), we keep a small record that it was sent: the email address, sign-in type, delivery status and time. We use it only so the email is never sent twice.</li>
 <li>To count free days fairly and prevent misuse (for example, reinstalling the app to get more free days), the app sends an identifier for the phone. We store it only in a one-way scrambled (hashed) form, together with the days free features were used. It is not used for advertising.</li>
 </ul>
 </section>
@@ -206,8 +207,10 @@
 <li>manage free uses and subscriptions;</li>
 <li>protect the service against misuse, fraud and abuse, for example with App Check and usage limits;</li>
 <li>fix crashes and improve reliability;</li>
+<li>send one welcome email after sign-in (see below);</li>
 <li>answer support requests and meet our legal obligations.</li>
 </ul>
+<p><strong>Welcome email.</strong> If you sign in with Google, Apple, or an email address and password, and the account was created on or after 20 November 2026, we send <strong>one</strong> welcome email to the sign-in email address the first time you reach the Home screen. It explains how to use the app. It is a one-time service email, not a newsletter or marketing list, and we send nothing else. We do not send it for mobile-number (OTP) sign-ins, for guests (“Skip for now”), or for Apple sign-ins that hide the email address. The email comes from support@satsuntech.com and is delivered by Brevo (section 7). Links in it go through our own link address, em.satsuntech.com, and Brevo may record whether the email was delivered, opened or clicked.</p>
 <p>We do <strong>not</strong> use personal information for advertising or marketing, and we do <strong>not</strong> sell it.</p>
 </section>
 <section id="artificial-intelligence-ai-features" class="level2">
@@ -302,6 +305,11 @@
 <td>Parent’s WhatsApp number and the weekly summary</td>
 </tr>
 <tr class="even">
+<td><strong>Brevo (Brevo SAS)</strong></td>
+<td>Sending the one-time welcome email</td>
+<td>Sign-in email address and first name (from the Google or Apple account name, if any); whether the email was delivered, opened or clicked</td>
+</tr>
+<tr class="even">
 <td><strong>Your device’s or browser’s speech services</strong></td>
 <td>Voice typing and device voice</td>
 <td>Your speech, processed by that service to produce text</td>
@@ -322,7 +330,7 @@
 </section>
 <section id="where-your-information-is-stored" class="level2">
 <h2>9. Where your information is stored</h2>
-<p>Your account and learning data are stored on Google Cloud through Firebase. Our server functions run in the United States (us-central1), and our voice service runs in Singapore. Our AI and other service providers may process information in the United States or other countries. These transfers are allowed under the DPDP Act unless the Government of India restricts transfers to a particular country.</p>
+<p>Your account and learning data are stored on Google Cloud through Firebase. Our server functions run in the United States (us-central1), and our voice service runs in Singapore. Our AI and other service providers may process information in the United States, the European Union (our email provider, Brevo, is based in France) or other countries. These transfers are allowed under the DPDP Act unless the Government of India restricts transfers to a particular country.</p>
 </section>
 <section id="how-we-protect-information" class="level2">
 <h2>10. How we protect information</h2>
@@ -340,6 +348,7 @@
 <li><strong>Account and learning data:</strong> kept while the account exists and deleted when you delete the account.</li>
 <li><strong>Answer-paper images:</strong> not kept on our servers after marking. Only the answers, marks and feedback are saved.</li>
 <li><strong>Crash reports:</strong> kept by Firebase Crashlytics for up to 90 days.</li>
+<li><strong>Welcome email record:</strong> kept while the account exists and deleted when you delete the account. Brevo keeps its own delivery logs for a limited time under its terms.</li>
 <li><strong>WhatsApp opt-out record:</strong> the hashed record described in section 6, kept so that we can respect the opt-out.</li>
 <li><strong>Purchase records:</strong> Google Play, Apple, RevenueCat and Razorpay keep transaction records under their own terms and tax laws.</li>
 <li><strong>Shared lesson cache:</strong> some standard AI lesson explanations are stored without any link to an account and reused for all students.</li>
@@ -349,7 +358,7 @@
 <section id="delete-account" class="level2">
 <h2>12. How to delete your TalentUp account and data</h2>
 <p><strong>In the app (Android, iPhone or web):</strong> open <strong>Profile → Delete account</strong> and confirm. You may be asked to sign in again first. If you signed in with Apple, you will also be asked to confirm with Apple, so that TalentUp’s access to your Apple Account is revoked.</p>
-<p><strong>This deletes:</strong> your sign-in account; the parent profile, including the WhatsApp number and setting; learning sessions; practice and test answers and marks; Mistake Book entries; study plans; mastery data; weekly statistics and parent reports; WhatsApp send history; free-use, subscription-status and usage records; and device-session records. Deletion starts as soon as you confirm.</p>
+<p><strong>This deletes:</strong> your sign-in account; the parent profile, including the WhatsApp number and setting; learning sessions; practice and test answers and marks; Mistake Book entries; study plans; mastery data; weekly statistics and parent reports; WhatsApp send history; the welcome email record; free-use, subscription-status and usage records; and device-session records. Deletion starts as soon as you confirm.</p>
 <p><strong>This is not deleted:</strong> the hashed WhatsApp opt-out record (section 6); purchase records held by Google Play, Apple, RevenueCat or Razorpay; crash reports until they expire (up to 90 days); and anything we must keep by law.</p>
 <p><strong>Subscriptions:</strong> deleting the account does <strong>not</strong> cancel a Google Play subscription. To cancel, open the Play Store app and go to <strong>Profile → Payments &amp; subscriptions → Subscriptions</strong>. Deleting the account also does <strong>not</strong> cancel an App Store subscription. To cancel on iPhone, open the <strong>Settings</strong> app, tap your name, then tap <strong>Subscriptions</strong>.</p>
 <p><strong>By email:</strong> if you cannot use the app, email <strong><a href="mailto:support@satsuntech.com">support@satsuntech.com</a></strong> with the subject “Delete my TalentUp account”. Send it from the email address on the account, or include the mobile number used to sign in. We will verify the request, delete the account and confirm by email.</p>
@@ -419,7 +428,7 @@ Website: <a href="https://satsuntech.com">satsuntech.com</a></p>
         <div class="footer-col">
           <h4>Education</h4>
           <ul>
-            <li><a href="/talentup/">TalentUp (CBSE)</a></li>
+            <li><a href="/talentup/">TalentUp</a></li>
             <li><a href="/talentup/class10-maths/">Class 10 Maths</a></li>
             <li><a href="/talentup/class11-maths/">Class 11 Maths</a></li>
             <li><a href="/talentup/class12-maths/">Class 12 Maths</a></li>
@@ -445,6 +454,8 @@ Website: <a href="https://satsuntech.com">satsuntech.com</a></p>
             <li><a href="/talentup/support/">TalentUp support</a></li>
             <li><a href="/talentup/privacy/">TalentUp privacy policy</a></li>
             <li><a href="/talentup/delete-account/">Delete your account</a></li>
+            <li><a href="/neetsupp/privacy/">NEETSupp privacy policy</a></li>
+            <li><a href="/neetsupp/terms/">NEETSupp terms</a></li>
             <li><a href="/privacy/">Website privacy</a></li>
             <li><a href="/terms/">Terms &amp; conditions</a></li>
             <li><a href="/refund-policy/">Refund &amp; cancellation</a></li>
