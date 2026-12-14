@@ -1546,3 +1546,24 @@ a.card:hover,
     color: #666;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Hero live background: a 16 s loop of maths constructions drawn for the 1440-wide
+   hero layout and centred on it. White pixels vanish through multiply.
+   -------------------------------------------------------------------------- */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1440px;
+  height: 792px;
+  transform: translateX(-50%);
+  object-fit: cover;
+  object-position: 50% 0;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero > .container { position: relative; z-index: 1; }
+@media (max-width: 1100px) { .hero-bg { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-bg { display: none; } }
