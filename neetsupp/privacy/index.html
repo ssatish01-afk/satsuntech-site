@@ -63,7 +63,7 @@
         <h1>Privacy Policy for NEETSupp</h1>
         <div class="meta">
           <span>Effective date: 18 November 2026</span>
-          <span>Last updated: 18 November 2026</span>
+          <span>Last updated: 23 December 2026</span>
           <span>Data Fiduciary: Satsun, Chennai, India</span>
         </div>
       </div>
@@ -104,22 +104,23 @@
         <section id="who-we-are">
           <h2>1. Who we are</h2>
           <p>NEETSupp is a NEET preparation app that lets students attempt previous-year NEET question papers as mock tests and see where they need to improve. It is published by <strong>Satsun</strong>, a sole proprietorship based in Chennai, India, trading as SatSun Tech ("we", "us"). For India's Digital Personal Data Protection Act, 2023, Satsun is the Data Fiduciary for the personal data described here.</p>
-          <p>This policy covers the NEETSupp Android app (package <code>com.satsun.neetsupp</code>) and, when it is released, the NEETSupp web version. NEETSupp is an independent app and is not affiliated with the National Testing Agency (NTA) or any examination body.</p>
+          <p>This policy covers the NEETSupp Android app (package <code>com.satsun.neetsupp</code>), the NEETSupp app for iPhone and iPad, and the NEETSupp web app. NEETSupp is an independent app and is not affiliated with the National Testing Agency (NTA) or any examination body.</p>
         </section>
 
         <section id="information-we-collect">
           <h2>2. Information we collect</h2>
 
           <h3>2.1 If you use the app without signing in</h3>
-          <p>No account is created and we do not receive your name, email address or phone number. We still receive the analytics and crash information described in 2.4 and 2.5.</p>
+          <p>No account is created and we do not receive your name, email address or phone number. We still receive the analytics and crash information described in 2.4 and 2.5. If you play narration without signing in, the app creates an anonymous ID so the audio can load. It has no name, email or phone number.</p>
 
           <h3>2.2 If you choose to sign in</h3>
           <p>Sign-in uses <strong>Firebase Authentication</strong>:</p>
           <ul>
             <li><strong>Google sign-in:</strong> we receive your name, email address and a unique Firebase user ID.</li>
             <li><strong>Phone number and one-time password (OTP):</strong> we receive your phone number and a unique Firebase user ID.</li>
+            <li><strong>Sign in with Apple (iPhone and iPad):</strong> we receive your Apple email address, or Apple's private relay address if you choose to hide your email, your name if you choose to share it, and a unique Firebase user ID.</li>
           </ul>
-          <p>We use the sign-in only to identify your account and to restore your purchases on a new phone. The Firebase user ID is linked to our purchase provider, RevenueCat, for that purpose.</p>
+          <p>We use the sign-in only to identify your account and to restore your purchases on a new device. The Firebase user ID is linked to our purchase provider, RevenueCat, for that purpose.</p>
 
           <h3>2.3 Your test data stays on your phone</h3>
           <p>Mock-test attempts, the answers you select, scores, the weakness and improvement report, your Mistake Notebook and drill history are stored <strong>only on your device</strong>. In this version of NEETSupp they are not uploaded to our servers or synced between devices, and they are worked out on the phone. No artificial-intelligence service receives your answers.</p>
@@ -129,13 +130,13 @@
           </ul>
 
           <h3>2.4 App usage (Firebase Analytics)</h3>
-          <p>We use <strong>Google Analytics for Firebase</strong> to understand how the app is used, for example app opens, a mock test started or submitted, the score band reached, and screens viewed. With these events Firebase also receives the app-instance ID and other device identifiers, the device model, operating-system and app versions, and an approximate country or region worked out from the IP address. We have turned off ad personalisation, we do not use this information for advertising, and we do not send names, email addresses or phone numbers to Analytics.</p>
+          <p>We use <strong>Google Analytics for Firebase</strong> to understand how the app is used, for example app opens, a mock test started or submitted, the score band reached, the paper taken, time spent, drill totals and screens viewed. Individual answers are not sent. With these events Firebase also receives the app-instance ID and other device identifiers, the device model, operating-system and app versions, and an approximate country or region worked out from the IP address. We have turned off ad personalisation, we do not use this information for advertising, and we do not send names, email addresses or phone numbers to Analytics.</p>
 
           <h3>2.5 Crash reports (Firebase Crashlytics)</h3>
-          <p>If the app crashes, <strong>Firebase Crashlytics</strong> sends a crash report: the error details, device model, operating-system and app versions, a Crashlytics installation identifier and the state of the device at the time of the crash, such as free memory. Crash reports are collected from released versions of the app.</p>
+          <p>If the app crashes, <strong>Firebase Crashlytics</strong> sends a crash report: the error details, device model, operating-system and app versions, a Crashlytics installation identifier and the state of the device at the time of the crash, such as free memory. Crash reports are collected from released versions of the Android and iOS apps, not from the web app.</p>
 
           <h3>2.6 Purchases</h3>
-          <p>Payments are processed by <strong>Google Play</strong>. <strong>RevenueCat</strong> manages purchases for us and receives purchase information such as the product bought, purchase and expiry dates and store transaction identifiers, linked to your Firebase user ID if you are signed in, or to an anonymous RevenueCat ID if you are not. We never receive or store card, UPI or bank-account details.</p>
+          <p>Purchases in the Android app are processed by <strong>Google Play</strong>, and purchases in the iPhone and iPad app by the <strong>Apple App Store</strong>. <strong>RevenueCat</strong> manages these store purchases for us and receives purchase information such as the product bought, purchase and expiry dates and store transaction identifiers, linked to your Firebase user ID if you are signed in, or to an anonymous RevenueCat ID if you are not. Purchases on our website are processed by <strong>Razorpay</strong>. For these we keep your user ID, the plan, the Razorpay order and payment IDs, and the purchase and expiry dates. We never receive or store card, UPI or bank-account details.</p>
 
           <h3>2.7 Support emails</h3>
           <p>If you write to us, we receive your email address and whatever you include in the message, and use it only to reply.</p>
@@ -165,11 +166,17 @@
             <table>
               <thead><tr><th>Provider</th><th>What it does</th><th>Data it receives</th></tr></thead>
               <tbody>
-                <tr><td>Google Firebase Authentication</td><td>Optional sign-in</td><td>Name and email (Google) or phone number (OTP); Firebase user ID</td></tr>
+                <tr><td>Google Firebase Authentication</td><td>Optional sign-in, and the anonymous ID used to load narration</td><td>Name and email (Google or Apple) or phone number (OTP); Firebase user ID or anonymous ID</td></tr>
+                <tr><td>Apple</td><td>Sign in with Apple; App Store payments (iPhone and iPad)</td><td>Apple email or private relay address and name if shared; your purchase, under your Apple ID</td></tr>
                 <tr><td>Google Analytics for Firebase</td><td>App usage statistics</td><td>Usage events, app-instance ID and device identifiers, device and app details, approximate region</td></tr>
                 <tr><td>Firebase Crashlytics</td><td>Crash reports</td><td>Crash details, device and app details, Crashlytics installation ID</td></tr>
-                <tr><td>Google Play</td><td>Payments</td><td>Your purchase, under your Google account</td></tr>
+                <tr><td>Google Play</td><td>Payments (Android)</td><td>Your purchase, under your Google account</td></tr>
                 <tr><td>RevenueCat</td><td>Purchase management and restore</td><td>Purchase details, Firebase user ID or anonymous ID</td></tr>
+                <tr><td>Razorpay</td><td>Web payments only</td><td>Payment details you enter at checkout; order and payment IDs</td></tr>
+                <tr><td>Firebase Cloud Storage</td><td>Narration audio</td><td>Audio requests, with your Firebase user ID or anonymous ID</td></tr>
+                <tr><td>Firebase Remote Config</td><td>App settings</td><td>App-instance ID, app version and device details</td></tr>
+                <tr><td>Firebase App Check</td><td>Checks the app is genuine</td><td>Device and app attestation tokens</td></tr>
+                <tr><td>Cloud Functions and Firestore</td><td>Web payment records only</td><td>User ID, plan, Razorpay order and payment IDs, purchase and expiry dates</td></tr>
               </tbody>
             </table>
           </div>
@@ -192,12 +199,12 @@
 
         <section id="storage-and-transfer">
           <h2>7. Where information is stored</h2>
-          <p>Test data is stored on your device. Sign-in, analytics, crash and purchase information is stored by Google and RevenueCat, whose servers may be in India or other countries, including the United States. These providers protect data under their own security and privacy commitments.</p>
+          <p>Test data is stored on your device. Sign-in, analytics, crash and purchase information is stored by Google, Apple, RevenueCat and Razorpay, whose servers may be in India or other countries, including the United States. These providers protect data under their own security and privacy commitments.</p>
         </section>
 
         <section id="security">
           <h2>8. How we protect information</h2>
-          <p>Information sent between the app and our providers is encrypted in transit (HTTPS). Access to our Firebase and RevenueCat accounts is limited to us and protected by sign-in security. No system is completely secure, but we work to protect your information and will act promptly on any breach as the law requires.</p>
+          <p>Information sent between the app and our providers is encrypted in transit (HTTPS). Access to our Firebase, RevenueCat and Razorpay accounts is limited to us and protected by sign-in security. No system is completely secure, but we work to protect your information and will act promptly on any breach as the law requires.</p>
         </section>
 
         <section id="retention">
@@ -207,7 +214,7 @@
             <li><strong>Test data on your phone:</strong> until you uninstall the app or clear its storage.</li>
             <li><strong>Analytics data:</strong> kept by Firebase for a limited period under our retention setting, and then deleted.</li>
             <li><strong>Crash reports:</strong> up to 90 days.</li>
-            <li><strong>Purchase records:</strong> kept by Google Play and RevenueCat under their terms, and by us where tax or accounting law requires.</li>
+            <li><strong>Purchase records:</strong> kept by Google Play, the Apple App Store, RevenueCat and Razorpay under their terms, and by us where tax or accounting law requires.</li>
             <li><strong>Support emails:</strong> as long as needed to answer follow-up questions, and deleted on request.</li>
           </ul>
         </section>
@@ -219,14 +226,16 @@
           <p>Uninstall NEETSupp, or open your phone's <strong>Settings → Apps → NEETSupp → Storage → Clear storage</strong>. This permanently removes your test attempts, answers, scores, Mistake Notebook and drill history.</p>
 
           <h3>Your sign-in account</h3>
+          <p><strong>In the app:</strong> open <strong>Profile</strong> and delete your account. Deleting it also ends a web plan.</p>
+          <p><strong>By email:</strong></p>
           <ol>
             <li>Email <a href="mailto:support@satsuntech.com?subject=Delete%20my%20NEETSupp%20account">support@satsuntech.com</a> with the subject <strong>"Delete my NEETSupp account"</strong>.</li>
             <li>Send it from the email address you signed in with, or include the phone number you used for OTP sign-in.</li>
             <li>We verify the request, delete the account within 30 days, and confirm by email.</li>
           </ol>
           <p><strong>What is deleted:</strong> your Firebase sign-in account (name, email address or phone number, and user ID) and the link between that user ID and your purchases at RevenueCat.</p>
-          <p><strong>What is kept:</strong> purchase records held by Google Play, and by RevenueCat and us where tax or accounting law requires; analytics in aggregate form; crash reports until they expire.</p>
-          <p><strong>Subscriptions are cancelled separately.</strong> Deleting your account does not cancel a Google Play subscription. Cancel it in the Play Store app → Profile → Payments &amp; subscriptions → Subscriptions → NEETSupp → Cancel.</p>
+          <p><strong>What is kept:</strong> purchase records held by Google Play and the Apple App Store, and by RevenueCat, Razorpay and us where tax or accounting law requires; analytics in aggregate form; crash reports until they expire.</p>
+          <p><strong>Store subscriptions are cancelled separately.</strong> Deleting your account does not cancel a Google Play or App Store subscription. On Android, cancel it in the Play Store app → Profile → Payments &amp; subscriptions → Subscriptions → NEETSupp → Cancel. On iPhone or iPad, cancel it in your Apple ID settings (Settings › your name › Subscriptions).</p>
         </section>
 
         <section id="your-rights">
